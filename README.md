@@ -1,11 +1,11 @@
 # Jayashree Rasoi
 
-[Download the signed Android APK](https://github.com/pjneha66/Jayashree-Rasoi/releases/latest)
+[Download the latest signed Android APK](https://github.com/pjneha66/Jayashree-Rasoi/releases/latest)
 
-Cook and serve 180 dishes across five branches and festival menus. Play in English, हिन्दी or मराठी. Free, offline and ad-free, with no in-app purchases.
+Cook 180 dishes across five branches and festival menus. Play in English, हिन्दी or मराठी. Free, offline and ad-free, with no in-app purchases.
 
-Choose the APK under Assets on the release page and open it on Android 7.0 or later with an up-to-date Android System WebView. A SHA-256 checksum is included for verification.
+Choose the APK under Assets on the release page and open it on Android 7.0 or later. A SHA-256 checksum is included for verification.
 
-Progress is stored locally in the app. Install updates over the existing app to keep your save. Browser saves are separate. Optional YouTube links open outside the game.
+Progress stays on your device. Install updates over the existing app to keep your save. When updating from version 1, keep Android System WebView enabled for the one-time save import. Browser saves are separate. Optional YouTube links open outside the game.
 
-This repository distributes Android builds. The Flutter/Dart app includes the React game and its assets.
+This repository distributes signed Android builds. Starting with version 2, the game runs in Dart and Flutter.
