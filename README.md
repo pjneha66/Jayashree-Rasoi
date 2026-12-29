@@ -2,7 +2,9 @@
 
 [Download the latest signed Android APK](https://github.com/pjneha66/Jayashree-Rasoi/releases/latest)
 
-Cook 180 dishes across five branches and festival menus. Play in English, हिन्दी or मराठी. Free, offline and ad-free, with no in-app purchases.
+Cook 380 dishes across 19 branches and festival menus. Play in English, हिन्दी or मराठी. Free, offline and ad-free, with no in-app purchases.
+
+Open World for cooking activities, local two-player challenges, staff training and restaurant customization. Device settings include three save profiles, backup and restore, and optional GitHub update checks. Voice guidance requires a compatible offline Android voice.
 
 Choose the APK under Assets on the release page and open it on Android 7.0 or later. A SHA-256 checksum is included for verification.
 
